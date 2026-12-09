@@ -48,7 +48,7 @@ prompt: Claude Code (`~/.claude/history.jsonl`) and Antigravity
 ## Install
 
 ```sh
-cargo install --path . --root ~/.local
+cargo install --locked --path . --root ~/.local
 rex-chronoid install
 ```
 
